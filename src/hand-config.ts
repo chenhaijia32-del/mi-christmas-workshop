@@ -1,0 +1,18 @@
+export const HAND = {
+  detection: 0.5,
+  presence: 0.5,
+  tracking: 0.5,
+  classification: 0.50,
+  inferenceHz: 30,
+  stableMs: 125,
+  stableFrames: 3,
+  swipeWindowMs: 420,
+  swipeDistance: 0.11,
+  swipeSpeed: 0.62,
+  swipeCooldownMs: 1100,
+  swipeDominance: 1.28,
+  swipeStraightness: 0.68,
+  pinchEnter: 0.26,
+  pinchRelease: 0.40,
+  pinchMs: 120,
+} as const
